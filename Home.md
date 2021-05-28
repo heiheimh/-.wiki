@@ -3,9 +3,9 @@
 
 ***
 ## 永久地址（大陆用户需科学上网）
-http://topcomic.cyou
+https://topcomic.cyou
 ### 当前可用地址
-http://topcomic.store
+https://topcomic.store
 
 ***
 
